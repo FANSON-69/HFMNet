@@ -78,13 +78,4 @@ DZFE requires the trajectory-derived features produced by GLFR, so the configura
 
 The model predicts six motion modes and uses the official evaluation metrics for each benchmark.
 
-## Citation
 
-```bibtex
-@article{wang2026hfmnet,
-  title   = {HFMNet: Kinematics-Enriched Encoding and Structure-Aware Future Refinement for Multimodal Trajectory Prediction},
-  author  = {Wang, Yuanfan and Li, Yang and Wang, Dongzhuo and Lei, Heng and Xia, Beihao and Bian, Yougang and Wang, Jianqiang},
-  journal = {IEEE Internet of Things Journal},
-  year    = {2026}
-}
-```
